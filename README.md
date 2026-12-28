@@ -1,20 +1,20 @@
-# Hi, I'm Vladimir Anyanov 👋
+# Привет, я Владимир Анянов 👋
 
-**AI Engineer / Python Backend Developer** — building production-ready LLM applications, RAG pipelines, and autonomous AI agents.
+**AI-инженер / Python Backend-разработчик** — создаю production-ready LLM-сервисы, RAG-пайплайны и автономных ИИ-агентов.
 
-### 🛠 Core Stack
-- **Languages & Backend:** Python, FastAPI, Asyncio, TypeScript
-- **AI / LLM / RAG:** OpenAI / OpenRouter / Mistral / Qwen, LangChain, LangGraph, LlamaIndex, QLoRA & DPO fine-tuning, Prompt Engineering & Evals
-- **Data & Infra:** PostgreSQL, SQLite, Redis, Docker, Docker Compose, Linux VPS, CI/CD
+### 🛠 Основной стек
+- **Языки и бэкенд:** Python, FastAPI, Asyncio, TypeScript
+- **AI / LLM / RAG:** OpenAI / OpenRouter / Mistral / Qwen, LangChain, LangGraph, LlamaIndex, QLoRA & DPO дообучение, Prompt Engineering и Evals
+- **Данные и инфраструктура:** PostgreSQL, SQLite, Redis, Docker, Docker Compose, Linux VPS, CI/CD
 
-### 🚀 Featured Projects
-- [**AIDA (Public)**](https://github.com/vsanyanov-ux/aida-public) — Multi-tenant FastAPI platform for autonomous customer service with PII Guard (152-FZ) and RSI evaluation suite.
-- [**Protocolist**](https://github.com/vsanyanov-ux/protocolist) — AI-powered meeting protocol generator with structured extraction and DOCX formatting.
-- [**Company AI**](https://github.com/vsanyanov-ux/company-ai) — Dual-contour corporate AI assistant ("Data Traffic Light") for working with documents and spreadsheets.
-- [**Personal Executive Agent**](https://github.com/vsanyanov-ux/personal-executive-agent) — Telegram AI assistant (`@Message_Analyst_Bot`) with Whisper voice transcription and Google Calendar integration.
-- [**Production-Ready RAG System**](https://github.com/vsanyanov-ux/Production-Ready-RAG-System) — Offline corporate RAG system with Qwen 2.5, LangChain, evaluation suite, and Docker deployment.
-- [**Fine-Tuning LoRA & DPO**](https://github.com/vsanyanov-ux/finetuning-lora-dpo) — QLoRA + DPO fine-tuning pipeline for `Qwen2.5-0.5B`.
+### 🚀 Ключевые проекты
+- [**AIDA (Public)**](https://github.com/vsanyanov-ux/aida-public) — мультитенантная FastAPI-платформа для автономного клиентского сервиса с PII Guard (152-ФЗ) и системой оценки качества (RSI Eval Suite).
+- [**Protocolist**](https://github.com/vsanyanov-ux/protocolist) — ИИ-генератор протоколов встреч со структурированным извлечением данных и экспортом в DOCX.
+- [**Company AI**](https://github.com/vsanyanov-ux/company-ai) — двухконтурный корпоративный ИИ-ассистент («Светофор данных») для работы с документами и таблицами.
+- [**Personal Executive Agent**](https://github.com/vsanyanov-ux/personal-executive-agent) — персональный Telegram-ассистент (`@Message_Analyst_Bot`) с транскрибацией голосовых (Whisper) и интеграцией с Google Календарём.
+- [**Production-Ready RAG System**](https://github.com/vsanyanov-ux/Production-Ready-RAG-System) — офлайн корпоративная RAG-система на базе Qwen 2.5 и LangChain с оценкой качества и Docker-развёртыванием.
+- [**Fine-Tuning LoRA & DPO**](https://github.com/vsanyanov-ux/finetuning-lora-dpo) — пайплайн дообучения `Qwen2.5-0.5B` методами QLoRA + DPO.
 
-### 📫 Reach Out
+### 📫 Контакты
 - **GitHub:** [@vsanyanov-ux](https://github.com/vsanyanov-ux)
-- **Location:** Volgodonsk, Russia (Remote / Full-time)
+- **Локация:** Волгодонск, Россия (Удалённо / Full-time)
